@@ -1,0 +1,12 @@
+{
+  "thresholds": {
+    "critical_temp": 35.0,
+    "warning_temp": 25.0,
+    "default_emissivity": 0.95
+  },
+  "equipment_defaults": {
+    "camera_id": "FLIR_A325sc",
+    "lens_focal_length": 25,
+    "detector_resolution": "640x480"
+  }
+}
